@@ -34,7 +34,7 @@ for l in list(open('archive/timeZones.txt', encoding='utf-8'))[1:]:
     rows.append({'country_code': c, 'country': countries[c]['name'], 'time_zone': z,
                  'standard_offset': fmt(raw), 'standard_offset_hours': raw,
                  'offset_january': fmt(jan), 'offset_july': fmt(jul),
-                 'observes_dst': 'true' if jan != jul else 'false', 'iana_comment': comments.get((c, z), '')})
+                 'offset_changes_jan_jul': 'true' if jan != jul else 'false', 'iana_comment': comments.get((c, z), '')})
 rows.sort(key=lambda r: (r['country_code'], r['standard_offset_hours'], r['time_zone']))
 
 pairs = sorted({(a, b) for a, v in countries.items() for b in v['neighbours'] if b in countries})

@@ -1,23 +1,23 @@
-Which countries span the most time zones, and which have the most neighbours? This dataset lists the time zones each of 250 countries and territories uses, with standard and summer offsets from UTC, and every pair of countries that share a land border. It joins GeoNames' country and time-zone files with the IANA time zone database, the one computers use to tell the time, and complements [country codes](https://datahub.io/core/country-codes).
+Which countries span the most time zones, and which have the most neighbours? This dataset lists the time zones each of 250 countries and territories uses, with standard and summer offsets from UTC, and the countries GeoNames lists as sharing a land border. It joins GeoNames' country and time-zone files with the IANA time zone database, the one computers use to tell the time, and complements [country codes](https://datahub.io/core/country-codes).
 
 ## What stands out
 
 - **Russia spans 11 time zones**, from UTC+02:00 in Kaliningrad to UTC+12:00 in Kamchatka. The United States (6, without its territories), Canada and Australia (5 each) come next.
-- **Russia and China each border 14 countries**, the most; Brazil borders 10. 87 countries and territories have no land border at all.
+- **Russia and China each border 14 countries**, the most; Brazil borders 10. 87 countries and territories have no land neighbours listed.
 - **Not every time zone is a whole hour.** 37 different standard offsets are in use, 11 of them not on the hour, such as India's UTC+05:30, Nepal's UTC+05:45 and New Zealand's Chatham Islands at UTC+12:45.
 
 ## Data
 
-- `data/country-time-zones.csv`: one row per country and IANA time zone (418), with standard offset, the offsets in force on 1 January and 1 July 2026, whether they differ (daylight saving time), and IANA's note on the region a zone covers.
+- `data/country-time-zones.csv`: one row per country and IANA time zone (418), with GeoNames' raw (standard) offset, the offsets in force on 1 January and 1 July 2026, whether they differ (daylight saving time; Morocco changes clocks for Ramadan instead, which this does not catch), and IANA's note on the region a zone covers.
 - `data/country-neighbours.csv`: one row per country and land neighbour (646 rows, each border in both directions).
 - `data/countries.csv`: each country with its ISO codes, continent, capital, number of land neighbours, number of time zones and its westernmost and easternmost offsets.
 
 ## Caveats
 
-- **Territories count separately.** France's often-quoted 12 time zones are spread over overseas territories with their own codes (French Polynesia, Réunion and others); France itself has one.
+- **Territories count separately.** Metropolitan France has one time zone; the often-quoted 12 include overseas territories that have their own codes here (French Polynesia, Réunion and others) and Clipperton, which is not listed.
 - **Time zones are the IANA ones**, which follow local practice: China officially uses one time zone, but the IANA list adds Xinjiang Time (UTC+06:00) for Urumqi. Antarctica counts the zones used at research stations.
-- **Kosovo** (XK) has no time zone of its own in GeoNames' list; it uses Central European Time like Serbia.
-- **Borders are land borders** as GeoNames lists them; sea neighbours and disputed borders are not included. Offsets are those in force in 2026 and change when governments change their clocks.
+- **Kosovo** (XK, a code GeoNames uses; Kosovo has no ISO code) has no time zone listed in GeoNames; it uses Central European Time.
+- **Borders are land borders as GeoNames lists them**, and the list is not complete (Canada and Greenland share Hans Island but are not listed); sea neighbours are not included. Offsets are those in force in 2026 and change when governments change their clocks.
 
 ## Source and licence
 

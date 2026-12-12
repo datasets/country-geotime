@@ -1,7 +1,7 @@
 {
   "name": "country-geotime",
   "title": "Country Time Zones and Neighbours",
-  "description": "The time zones each country uses, with standard and summer UTC offsets, and which countries share a land border, for 250 countries and territories, from GeoNames and the IANA time zone database. Russia spans 11 time zones, more than any other country; Russia and China each border 14 countries.",
+  "description": "The time zones each country uses, with standard and summer UTC offsets, and which countries GeoNames lists as sharing a land border, for 250 countries and territories, from GeoNames and the IANA time zone database. Russia spans 11 time zones, more than any other country; Russia and China each border 14 countries.",
   "status": "enriched",
   "version": "2026.12.12",
   "keywords": [
@@ -53,7 +53,7 @@
           {
             "name": "country_code",
             "type": "string",
-            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+            "description": "ISO 3166-1 alpha-2 code; XK for Kosovo is a convention GeoNames uses (Kosovo has no ISO code)."
           },
           {
             "name": "country",
@@ -68,7 +68,7 @@
           {
             "name": "standard_offset",
             "type": "string",
-            "description": "Standard (winter) offset from UTC, as UTC+hh:mm."
+            "description": "GeoNames' raw offset from UTC, independent of daylight saving time, as UTC+hh:mm. It can differ from the January offset where rules have changed (Vancouver: raw UTC-07:00)."
           },
           {
             "name": "standard_offset_hours",
@@ -86,9 +86,9 @@
             "description": "Offset in force on 1 July 2026."
           },
           {
-            "name": "observes_dst",
+            "name": "offset_changes_jan_jul",
             "type": "boolean",
-            "description": "True if the January and July 2026 offsets differ (daylight saving time in either hemisphere)."
+            "description": "True if the offsets on 1 January and 1 July 2026 differ (daylight saving time in either hemisphere). False does not rule out other clock changes (Morocco changes its clocks for Ramadan)."
           },
           {
             "name": "iana_comment",
@@ -113,7 +113,7 @@
           {
             "name": "country_code",
             "type": "string",
-            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+            "description": "ISO 3166-1 alpha-2 code; XK for Kosovo is a convention GeoNames uses (Kosovo has no ISO code)."
           },
           {
             "name": "country",
@@ -148,7 +148,7 @@
           {
             "name": "country_code",
             "type": "string",
-            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+            "description": "ISO 3166-1 alpha-2 code; XK for Kosovo is a convention GeoNames uses (Kosovo has no ISO code)."
           },
           {
             "name": "iso3",
@@ -178,7 +178,7 @@
           {
             "name": "land_neighbours",
             "type": "integer",
-            "description": "Countries it shares a land border with."
+            "description": "Countries GeoNames lists as sharing a land border (its list is not complete: Canada and Greenland share Hans Island but are not listed)."
           },
           {
             "name": "time_zone_ids",
@@ -211,7 +211,7 @@
     {
       "name": "most-time-zones",
       "title": "Russia spans 11 time zones, more than any other country",
-      "description": "Distinct standard UTC offsets used in each country, for those with four or more (Antarctica counts the time zones of its research stations). Russia runs from UTC+02:00 in Kaliningrad to UTC+12:00 in Kamchatka. France's often-quoted 12 zones are spread over territories that have their own country codes here.",
+      "description": "Distinct standard UTC offsets used in each country, for those with four or more (Antarctica counts the time zones of its research stations). Russia runs from UTC+02:00 in Kaliningrad to UTC+12:00 in Kamchatka. Metropolitan France has one; France's often-quoted 12 include territories that have their own codes here, and Clipperton, which is not listed.",
       "resourceName": "countries",
       "specType": "plot",
       "spec": {

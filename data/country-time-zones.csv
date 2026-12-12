@@ -1,4 +1,4 @@
-country_code,country,time_zone,standard_offset,standard_offset_hours,offset_january,offset_july,observes_dst,iana_comment
+country_code,country,time_zone,standard_offset,standard_offset_hours,offset_january,offset_july,offset_changes_jan_jul,iana_comment
 AD,Andorra,Europe/Andorra,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
 AE,United Arab Emirates,Asia/Dubai,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
 AF,Afghanistan,Asia/Kabul,UTC+04:30,4.5,UTC+04:30,UTC+04:30,false,

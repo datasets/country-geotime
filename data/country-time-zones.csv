@@ -1,0 +1,419 @@
+country_code,country,time_zone,standard_offset,standard_offset_hours,offset_january,offset_july,observes_dst,iana_comment
+AD,Andorra,Europe/Andorra,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+AE,United Arab Emirates,Asia/Dubai,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+AF,Afghanistan,Asia/Kabul,UTC+04:30,4.5,UTC+04:30,UTC+04:30,false,
+AG,Antigua and Barbuda,America/Antigua,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+AI,Anguilla,America/Anguilla,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+AL,Albania,Europe/Tirane,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+AM,Armenia,Asia/Yerevan,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+AO,Angola,Africa/Luanda,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+AQ,Antarctica,Antarctica/Palmer,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Palmer
+AQ,Antarctica,Antarctica/Rothera,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Rothera
+AQ,Antarctica,Antarctica/Troll,UTC+00:00,0.0,UTC+00:00,UTC+02:00,true,Troll
+AQ,Antarctica,Antarctica/Syowa,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,Syowa
+AQ,Antarctica,Antarctica/Mawson,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Mawson
+AQ,Antarctica,Antarctica/Vostok,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Vostok
+AQ,Antarctica,Antarctica/Davis,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,Davis
+AQ,Antarctica,Antarctica/Casey,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,Casey
+AQ,Antarctica,Antarctica/DumontDUrville,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,Dumont-d'Urville
+AQ,Antarctica,Antarctica/McMurdo,UTC+12:00,12.0,UTC+13:00,UTC+12:00,true,"New Zealand time - McMurdo, South Pole"
+AR,Argentina,America/Argentina/Buenos_Aires,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Buenos Aires (BA, CF)"
+AR,Argentina,America/Argentina/Catamarca,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Catamarca (CT), Chubut (CH)"
+AR,Argentina,America/Argentina/Cordoba,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)"
+AR,Argentina,America/Argentina/Jujuy,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Jujuy (JY)
+AR,Argentina,America/Argentina/La_Rioja,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,La Rioja (LR)
+AR,Argentina,America/Argentina/Mendoza,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Mendoza (MZ)
+AR,Argentina,America/Argentina/Rio_Gallegos,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Santa Cruz (SC)
+AR,Argentina,America/Argentina/Salta,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Salta (SA, LP, NQ, RN)"
+AR,Argentina,America/Argentina/San_Juan,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,San Juan (SJ)
+AR,Argentina,America/Argentina/San_Luis,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,San Luis (SL)
+AR,Argentina,America/Argentina/Tucuman,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Tucuman (TM)
+AR,Argentina,America/Argentina/Ushuaia,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Tierra del Fuego (TF)
+AS,American Samoa,Pacific/Pago_Pago,UTC-11:00,-11.0,UTC-11:00,UTC-11:00,false,
+AT,Austria,Europe/Vienna,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+AU,Australia,Australia/Perth,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,Western Australia (most areas)
+AU,Australia,Australia/Eucla,UTC+08:45,8.75,UTC+08:45,UTC+08:45,false,Western Australia (Eucla)
+AU,Australia,Australia/Adelaide,UTC+09:30,9.5,UTC+10:30,UTC+09:30,true,South Australia
+AU,Australia,Australia/Broken_Hill,UTC+09:30,9.5,UTC+10:30,UTC+09:30,true,New South Wales (Yancowinna)
+AU,Australia,Australia/Darwin,UTC+09:30,9.5,UTC+09:30,UTC+09:30,false,Northern Territory
+AU,Australia,Antarctica/Macquarie,UTC+10:00,10.0,UTC+11:00,UTC+10:00,true,Macquarie Island
+AU,Australia,Australia/Brisbane,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,Queensland (most areas)
+AU,Australia,Australia/Hobart,UTC+10:00,10.0,UTC+11:00,UTC+10:00,true,Tasmania
+AU,Australia,Australia/Lindeman,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,Queensland (Whitsunday Islands)
+AU,Australia,Australia/Melbourne,UTC+10:00,10.0,UTC+11:00,UTC+10:00,true,Victoria
+AU,Australia,Australia/Sydney,UTC+10:00,10.0,UTC+11:00,UTC+10:00,true,New South Wales (most areas)
+AU,Australia,Australia/Lord_Howe,UTC+10:30,10.5,UTC+11:00,UTC+10:30,true,Lord Howe Island
+AW,Aruba,America/Aruba,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+AX,Aland Islands,Europe/Mariehamn,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+AZ,Azerbaijan,Asia/Baku,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+BA,Bosnia and Herzegovina,Europe/Sarajevo,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+BB,Barbados,America/Barbados,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+BD,Bangladesh,Asia/Dhaka,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,
+BE,Belgium,Europe/Brussels,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+BF,Burkina Faso,Africa/Ouagadougou,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+BG,Bulgaria,Europe/Sofia,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+BH,Bahrain,Asia/Bahrain,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+BI,Burundi,Africa/Bujumbura,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+BJ,Benin,Africa/Porto-Novo,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+BL,Saint Barthelemy,America/St_Barthelemy,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+BM,Bermuda,Atlantic/Bermuda,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,
+BN,Brunei,Asia/Brunei,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+BO,Bolivia,America/La_Paz,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+BQ,"Bonaire, Saint Eustatius and Saba ",America/Kralendijk,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+BR,Brazil,America/Eirunepe,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,Amazonas (west)
+BR,Brazil,America/Rio_Branco,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,Acre
+BR,Brazil,America/Boa_Vista,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,Roraima
+BR,Brazil,America/Campo_Grande,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,Mato Grosso do Sul
+BR,Brazil,America/Cuiaba,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,Mato Grosso
+BR,Brazil,America/Manaus,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,Amazonas (east)
+BR,Brazil,America/Porto_Velho,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,Rondonia
+BR,Brazil,America/Araguaina,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Tocantins
+BR,Brazil,America/Bahia,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Bahia
+BR,Brazil,America/Belem,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Para (east), Amapa"
+BR,Brazil,America/Fortaleza,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Brazil (northeast: MA, PI, CE, RN, PB)"
+BR,Brazil,America/Maceio,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Alagoas, Sergipe"
+BR,Brazil,America/Recife,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Pernambuco
+BR,Brazil,America/Santarem,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Para (west)
+BR,Brazil,America/Sao_Paulo,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,"Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)"
+BR,Brazil,America/Noronha,UTC-02:00,-2.0,UTC-02:00,UTC-02:00,false,Atlantic islands
+BS,Bahamas,America/Nassau,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,
+BT,Bhutan,Asia/Thimphu,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,
+BW,Botswana,Africa/Gaborone,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+BY,Belarus,Europe/Minsk,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+BZ,Belize,America/Belize,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+CA,Canada,America/Cambridge_Bay,UTC-07:00,-7.0,UTC-07:00,UTC-06:00,true,Mountain - NU (west)
+CA,Canada,America/Creston,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,MST - BC (Creston)
+CA,Canada,America/Dawson,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,MST - Yukon (west)
+CA,Canada,America/Dawson_Creek,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,"MST - BC (Dawson Cr, Ft St John)"
+CA,Canada,America/Fort_Nelson,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,MST - BC (Ft Nelson)
+CA,Canada,America/Vancouver,UTC-07:00,-7.0,UTC-08:00,UTC-07:00,true,MST - BC (most areas)
+CA,Canada,America/Whitehorse,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,MST - Yukon (east)
+CA,Canada,America/Edmonton,UTC-06:00,-6.0,UTC-07:00,UTC-06:00,true,"CST - AB, BC(E), NT(E), SK(W)"
+CA,Canada,America/Inuvik,UTC-06:00,-6.0,UTC-07:00,UTC-06:00,true,CST - NT (west)
+CA,Canada,America/Rankin_Inlet,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - NU (central)
+CA,Canada,America/Regina,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,CST - SK (most areas)
+CA,Canada,America/Resolute,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - NU (Resolute)
+CA,Canada,America/Swift_Current,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,CST - SK (midwest)
+CA,Canada,America/Atikokan,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,"EST - ON (Atikokan), NU (Coral H)"
+CA,Canada,America/Iqaluit,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - NU (most areas)
+CA,Canada,America/Toronto,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - ON & QC (most areas)
+CA,Canada,America/Winnipeg,UTC-05:00,-5.0,UTC-06:00,UTC-05:00,true,"EST - Manitoba, ON (northwest)"
+CA,Canada,America/Blanc-Sablon,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,AST - QC (Lower North Shore)
+CA,Canada,America/Glace_Bay,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,Atlantic - NS (Cape Breton)
+CA,Canada,America/Goose_Bay,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,Atlantic - Labrador (most areas)
+CA,Canada,America/Halifax,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,"Atlantic - NS (most areas), PE"
+CA,Canada,America/Moncton,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,Atlantic - New Brunswick
+CA,Canada,America/St_Johns,UTC-03:30,-3.5,UTC-03:30,UTC-02:30,true,"Newfoundland, Labrador (SE)"
+CC,Cocos Islands,Indian/Cocos,UTC+06:30,6.5,UTC+06:30,UTC+06:30,false,
+CD,Democratic Republic of the Congo,Africa/Kinshasa,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,Dem. Rep. of Congo (west)
+CD,Democratic Republic of the Congo,Africa/Lubumbashi,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,Dem. Rep. of Congo (east)
+CF,Central African Republic,Africa/Bangui,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+CG,Republic of the Congo,Africa/Brazzaville,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+CH,Switzerland,Europe/Zurich,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+CI,Ivory Coast,Africa/Abidjan,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+CK,Cook Islands,Pacific/Rarotonga,UTC-10:00,-10.0,UTC-10:00,UTC-10:00,false,
+CL,Chile,Pacific/Easter,UTC-06:00,-6.0,UTC-05:00,UTC-06:00,true,Easter Island
+CL,Chile,America/Santiago,UTC-04:00,-4.0,UTC-03:00,UTC-04:00,true,most of Chile
+CL,Chile,America/Coyhaique,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Aysen Region
+CL,Chile,America/Punta_Arenas,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,Magallanes Region
+CM,Cameroon,Africa/Douala,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+CN,China,Asia/Urumqi,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,Xinjiang Time
+CN,China,Asia/Shanghai,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,Beijing Time
+CO,Colombia,America/Bogota,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,
+CR,Costa Rica,America/Costa_Rica,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+CU,Cuba,America/Havana,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,
+CV,Cabo Verde,Atlantic/Cape_Verde,UTC-01:00,-1.0,UTC-01:00,UTC-01:00,false,
+CW,Curacao,America/Curacao,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+CX,Christmas Island,Indian/Christmas,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,
+CY,Cyprus,Asia/Famagusta,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,Northern Cyprus
+CY,Cyprus,Asia/Nicosia,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,most of Cyprus
+CZ,Czechia,Europe/Prague,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+DE,Germany,Europe/Berlin,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,most of Germany
+DE,Germany,Europe/Busingen,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,Busingen
+DJ,Djibouti,Africa/Djibouti,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+DK,Denmark,Europe/Copenhagen,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+DM,Dominica,America/Dominica,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+DO,Dominican Republic,America/Santo_Domingo,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+DZ,Algeria,Africa/Algiers,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+EC,Ecuador,Pacific/Galapagos,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,Galapagos Islands
+EC,Ecuador,America/Guayaquil,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,Ecuador (mainland)
+EE,Estonia,Europe/Tallinn,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+EG,Egypt,Africa/Cairo,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+EH,Western Sahara,Africa/El_Aaiun,UTC+00:00,0.0,UTC+01:00,UTC+01:00,false,
+ER,Eritrea,Africa/Asmara,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+ES,Spain,Atlantic/Canary,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,Canary Islands
+ES,Spain,Africa/Ceuta,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,"Ceuta, Melilla"
+ES,Spain,Europe/Madrid,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,Spain (mainland)
+ET,Ethiopia,Africa/Addis_Ababa,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+FI,Finland,Europe/Helsinki,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+FJ,Fiji,Pacific/Fiji,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,
+FK,Falkland Islands,Atlantic/Stanley,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,
+FM,Micronesia,Pacific/Chuuk,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,"Chuuk/Truk, Yap"
+FM,Micronesia,Pacific/Kosrae,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,Kosrae
+FM,Micronesia,Pacific/Pohnpei,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,Pohnpei/Ponape
+FO,Faroe Islands,Atlantic/Faroe,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+FR,France,Europe/Paris,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+GA,Gabon,Africa/Libreville,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+GB,United Kingdom,Europe/London,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+GD,Grenada,America/Grenada,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+GE,Georgia,Asia/Tbilisi,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+GF,French Guiana,America/Cayenne,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,
+GG,Guernsey,Europe/Guernsey,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+GH,Ghana,Africa/Accra,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+GI,Gibraltar,Europe/Gibraltar,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+GL,Greenland,America/Thule,UTC-04:00,-4.0,UTC-04:00,UTC-03:00,true,Thule/Pituffik
+GL,Greenland,America/Nuuk,UTC-02:00,-2.0,UTC-02:00,UTC-01:00,true,most of Greenland
+GL,Greenland,America/Scoresbysund,UTC-02:00,-2.0,UTC-02:00,UTC-01:00,true,Scoresbysund/Ittoqqortoormiit
+GL,Greenland,America/Danmarkshavn,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,National Park (east coast)
+GM,Gambia,Africa/Banjul,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+GN,Guinea,Africa/Conakry,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+GP,Guadeloupe,America/Guadeloupe,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+GQ,Equatorial Guinea,Africa/Malabo,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+GR,Greece,Europe/Athens,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+GS,South Georgia and the South Sandwich Islands,Atlantic/South_Georgia,UTC-02:00,-2.0,UTC-02:00,UTC-02:00,false,
+GT,Guatemala,America/Guatemala,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+GU,Guam,Pacific/Guam,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,
+GW,Guinea-Bissau,Africa/Bissau,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+GY,Guyana,America/Guyana,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+HK,Hong Kong,Asia/Hong_Kong,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+HN,Honduras,America/Tegucigalpa,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+HR,Croatia,Europe/Zagreb,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+HT,Haiti,America/Port-au-Prince,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,
+HU,Hungary,Europe/Budapest,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+ID,Indonesia,Asia/Jakarta,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,"Java, Sumatra"
+ID,Indonesia,Asia/Pontianak,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,"Borneo (west, central)"
+ID,Indonesia,Asia/Makassar,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,"Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)"
+ID,Indonesia,Asia/Jayapura,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,"New Guinea (West Papua / Irian Jaya), Malukus/Moluccas"
+IE,Ireland,Europe/Dublin,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+IL,Israel,Asia/Jerusalem,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+IM,Isle of Man,Europe/Isle_of_Man,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+IN,India,Asia/Kolkata,UTC+05:30,5.5,UTC+05:30,UTC+05:30,false,
+IO,British Indian Ocean Territory,Indian/Chagos,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,
+IQ,Iraq,Asia/Baghdad,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+IR,Iran,Asia/Tehran,UTC+03:30,3.5,UTC+03:30,UTC+03:30,false,
+IS,Iceland,Atlantic/Reykjavik,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+IT,Italy,Europe/Rome,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+JE,Jersey,Europe/Jersey,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,
+JM,Jamaica,America/Jamaica,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,
+JO,Jordan,Asia/Amman,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+JP,Japan,Asia/Tokyo,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,
+KE,Kenya,Africa/Nairobi,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+KG,Kyrgyzstan,Asia/Bishkek,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,
+KH,Cambodia,Asia/Phnom_Penh,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,
+KI,Kiribati,Pacific/Tarawa,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,Gilbert Islands
+KI,Kiribati,Pacific/Kanton,UTC+13:00,13.0,UTC+13:00,UTC+13:00,false,Phoenix Islands
+KI,Kiribati,Pacific/Kiritimati,UTC+14:00,14.0,UTC+14:00,UTC+14:00,false,Line Islands
+KM,Comoros,Indian/Comoro,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+KN,Saint Kitts and Nevis,America/St_Kitts,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+KP,North Korea,Asia/Pyongyang,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,
+KR,South Korea,Asia/Seoul,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,
+KW,Kuwait,Asia/Kuwait,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+KY,Cayman Islands,America/Cayman,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,
+KZ,Kazakhstan,Asia/Almaty,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,most of Kazakhstan
+KZ,Kazakhstan,Asia/Aqtau,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Mangghystau/Mankistau
+KZ,Kazakhstan,Asia/Aqtobe,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Aqtobe/Aktobe
+KZ,Kazakhstan,Asia/Atyrau,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Atyrau/Atirau/Gur'yev
+KZ,Kazakhstan,Asia/Oral,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,West Kazakhstan
+KZ,Kazakhstan,Asia/Qostanay,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Qostanay/Kostanay/Kustanay
+KZ,Kazakhstan,Asia/Qyzylorda,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Qyzylorda/Kyzylorda/Kzyl-Orda
+LA,Laos,Asia/Vientiane,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,
+LB,Lebanon,Asia/Beirut,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+LC,Saint Lucia,America/St_Lucia,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+LI,Liechtenstein,Europe/Vaduz,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+LK,Sri Lanka,Asia/Colombo,UTC+05:30,5.5,UTC+05:30,UTC+05:30,false,
+LR,Liberia,Africa/Monrovia,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+LS,Lesotho,Africa/Maseru,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+LT,Lithuania,Europe/Vilnius,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+LU,Luxembourg,Europe/Luxembourg,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+LV,Latvia,Europe/Riga,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+LY,Libya,Africa/Tripoli,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+MA,Morocco,Africa/Casablanca,UTC+00:00,0.0,UTC+01:00,UTC+01:00,false,
+MC,Monaco,Europe/Monaco,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+MD,Moldova,Europe/Chisinau,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+ME,Montenegro,Europe/Podgorica,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+MF,Saint Martin,America/Marigot,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+MG,Madagascar,Indian/Antananarivo,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+MH,Marshall Islands,Pacific/Kwajalein,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,Kwajalein
+MH,Marshall Islands,Pacific/Majuro,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,most of Marshall Islands
+MK,North Macedonia,Europe/Skopje,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+ML,Mali,Africa/Bamako,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+MM,Myanmar,Asia/Yangon,UTC+06:30,6.5,UTC+06:30,UTC+06:30,false,
+MN,Mongolia,Asia/Hovd,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,"Bayan-Olgii, Hovd, Uvs"
+MN,Mongolia,Asia/Ulaanbaatar,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,most of Mongolia
+MO,Macao,Asia/Macau,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+MP,Northern Mariana Islands,Pacific/Saipan,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,
+MQ,Martinique,America/Martinique,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+MR,Mauritania,Africa/Nouakchott,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+MS,Montserrat,America/Montserrat,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+MT,Malta,Europe/Malta,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+MU,Mauritius,Indian/Mauritius,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+MV,Maldives,Indian/Maldives,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,
+MW,Malawi,Africa/Blantyre,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+MX,Mexico,America/Tijuana,UTC-08:00,-8.0,UTC-08:00,UTC-07:00,true,Baja California
+MX,Mexico,America/Ciudad_Juarez,UTC-07:00,-7.0,UTC-07:00,UTC-06:00,true,Chihuahua (US border - west)
+MX,Mexico,America/Hermosillo,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,Sonora
+MX,Mexico,America/Mazatlan,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,"Baja California Sur, Nayarit (most areas), Sinaloa"
+MX,Mexico,America/Bahia_Banderas,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,Bahia de Banderas
+MX,Mexico,America/Chihuahua,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,Chihuahua (most areas)
+MX,Mexico,America/Matamoros,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,"Coahuila, Nuevo Leon, Tamaulipas (US border)"
+MX,Mexico,America/Merida,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,"Campeche, Yucatan"
+MX,Mexico,America/Mexico_City,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,Central Mexico
+MX,Mexico,America/Monterrey,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,"Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)"
+MX,Mexico,America/Ojinaga,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Chihuahua (US border - east)
+MX,Mexico,America/Cancun,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,Quintana Roo
+MY,Malaysia,Asia/Kuala_Lumpur,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,Malaysia (peninsula)
+MY,Malaysia,Asia/Kuching,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,"Sabah, Sarawak"
+MZ,Mozambique,Africa/Maputo,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+NA,Namibia,Africa/Windhoek,UTC+01:00,1.0,UTC+02:00,UTC+02:00,false,
+NC,New Caledonia,Pacific/Noumea,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,
+NE,Niger,Africa/Niamey,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+NF,Norfolk Island,Pacific/Norfolk,UTC+11:00,11.0,UTC+12:00,UTC+11:00,true,
+NG,Nigeria,Africa/Lagos,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+NI,Nicaragua,America/Managua,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+NL,The Netherlands,Europe/Amsterdam,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+NO,Norway,Europe/Oslo,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+NP,Nepal,Asia/Kathmandu,UTC+05:45,5.75,UTC+05:45,UTC+05:45,false,
+NR,Nauru,Pacific/Nauru,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,
+NU,Niue,Pacific/Niue,UTC-11:00,-11.0,UTC-11:00,UTC-11:00,false,
+NZ,New Zealand,Pacific/Auckland,UTC+12:00,12.0,UTC+13:00,UTC+12:00,true,most of New Zealand
+NZ,New Zealand,Pacific/Chatham,UTC+12:45,12.75,UTC+13:45,UTC+12:45,true,Chatham Islands
+OM,Oman,Asia/Muscat,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+PA,Panama,America/Panama,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,
+PE,Peru,America/Lima,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,
+PF,French Polynesia,Pacific/Tahiti,UTC-10:00,-10.0,UTC-10:00,UTC-10:00,false,Society Islands
+PF,French Polynesia,Pacific/Marquesas,UTC-09:30,-9.5,UTC-09:30,UTC-09:30,false,Marquesas Islands
+PF,French Polynesia,Pacific/Gambier,UTC-09:00,-9.0,UTC-09:00,UTC-09:00,false,Gambier Islands
+PG,Papua New Guinea,Pacific/Port_Moresby,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,most of Papua New Guinea
+PG,Papua New Guinea,Pacific/Bougainville,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,Bougainville
+PH,Philippines,Asia/Manila,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+PK,Pakistan,Asia/Karachi,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,
+PL,Poland,Europe/Warsaw,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+PM,Saint Pierre and Miquelon,America/Miquelon,UTC-03:00,-3.0,UTC-03:00,UTC-02:00,true,
+PN,Pitcairn,Pacific/Pitcairn,UTC-08:00,-8.0,UTC-08:00,UTC-08:00,false,
+PR,Puerto Rico,America/Puerto_Rico,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+PS,Palestinian Territory,Asia/Gaza,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,Gaza Strip
+PS,Palestinian Territory,Asia/Hebron,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,West Bank
+PT,Portugal,Atlantic/Azores,UTC-01:00,-1.0,UTC-01:00,UTC+00:00,true,Azores
+PT,Portugal,Atlantic/Madeira,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,Madeira Islands
+PT,Portugal,Europe/Lisbon,UTC+00:00,0.0,UTC+00:00,UTC+01:00,true,Portugal (mainland)
+PW,Palau,Pacific/Palau,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,
+PY,Paraguay,America/Asuncion,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,
+QA,Qatar,Asia/Qatar,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+RE,Reunion,Indian/Reunion,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+RO,Romania,Europe/Bucharest,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,
+RS,Serbia,Europe/Belgrade,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+RU,Russia,Europe/Kaliningrad,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,MSK-01 - Kaliningrad
+RU,Russia,Europe/Kirov,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,MSK+00 - Kirov
+RU,Russia,Europe/Moscow,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,MSK+00 - Moscow area
+RU,Russia,Europe/Volgograd,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,MSK+00 - Volgograd
+RU,Russia,Europe/Astrakhan,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,MSK+01 - Astrakhan
+RU,Russia,Europe/Samara,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,"MSK+01 - Samara, Udmurtia"
+RU,Russia,Europe/Saratov,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,MSK+01 - Saratov
+RU,Russia,Europe/Ulyanovsk,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,MSK+01 - Ulyanovsk
+RU,Russia,Asia/Yekaterinburg,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,MSK+02 - Urals
+RU,Russia,Asia/Omsk,UTC+06:00,6.0,UTC+06:00,UTC+06:00,false,MSK+03 - Omsk
+RU,Russia,Asia/Barnaul,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,MSK+04 - Altai
+RU,Russia,Asia/Krasnoyarsk,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,MSK+04 - Krasnoyarsk area
+RU,Russia,Asia/Novokuznetsk,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,MSK+04 - Kemerovo
+RU,Russia,Asia/Novosibirsk,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,MSK+04 - Novosibirsk
+RU,Russia,Asia/Tomsk,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,MSK+04 - Tomsk
+RU,Russia,Asia/Irkutsk,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,"MSK+05 - Irkutsk, Buryatia"
+RU,Russia,Asia/Chita,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,MSK+06 - Zabaykalsky
+RU,Russia,Asia/Khandyga,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,"MSK+06 - Tomponsky, Ust-Maysky"
+RU,Russia,Asia/Yakutsk,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,MSK+06 - Lena River
+RU,Russia,Asia/Ust-Nera,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,MSK+07 - Oymyakonsky
+RU,Russia,Asia/Vladivostok,UTC+10:00,10.0,UTC+10:00,UTC+10:00,false,MSK+07 - Amur River
+RU,Russia,Asia/Magadan,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,MSK+08 - Magadan
+RU,Russia,Asia/Sakhalin,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,MSK+08 - Sakhalin Island
+RU,Russia,Asia/Srednekolymsk,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,"MSK+08 - Sakha (E), N Kuril Is"
+RU,Russia,Asia/Anadyr,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,MSK+09 - Bering Sea
+RU,Russia,Asia/Kamchatka,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,MSK+09 - Kamchatka
+RW,Rwanda,Africa/Kigali,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+SA,Saudi Arabia,Asia/Riyadh,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+SB,Solomon Islands,Pacific/Guadalcanal,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,
+SC,Seychelles,Indian/Mahe,UTC+04:00,4.0,UTC+04:00,UTC+04:00,false,
+SD,Sudan,Africa/Khartoum,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+SE,Sweden,Europe/Stockholm,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+SG,Singapore,Asia/Singapore,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+SH,Saint Helena,Atlantic/St_Helena,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+SI,Slovenia,Europe/Ljubljana,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+SJ,Svalbard and Jan Mayen,Arctic/Longyearbyen,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+SK,Slovakia,Europe/Bratislava,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+SL,Sierra Leone,Africa/Freetown,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+SM,San Marino,Europe/San_Marino,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+SN,Senegal,Africa/Dakar,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+SO,Somalia,Africa/Mogadishu,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+SR,Suriname,America/Paramaribo,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,
+SS,South Sudan,Africa/Juba,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+ST,Sao Tome and Principe,Africa/Sao_Tome,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+SV,El Salvador,America/El_Salvador,UTC-06:00,-6.0,UTC-06:00,UTC-06:00,false,
+SX,Sint Maarten,America/Lower_Princes,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+SY,Syria,Asia/Damascus,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+SZ,Eswatini,Africa/Mbabane,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+TC,Turks and Caicos Islands,America/Grand_Turk,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,
+TD,Chad,Africa/Ndjamena,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+TF,French Southern Territories,Indian/Kerguelen,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,
+TG,Togo,Africa/Lome,UTC+00:00,0.0,UTC+00:00,UTC+00:00,false,
+TH,Thailand,Asia/Bangkok,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,
+TJ,Tajikistan,Asia/Dushanbe,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,
+TK,Tokelau,Pacific/Fakaofo,UTC+13:00,13.0,UTC+13:00,UTC+13:00,false,
+TL,Timor Leste,Asia/Dili,UTC+09:00,9.0,UTC+09:00,UTC+09:00,false,
+TM,Turkmenistan,Asia/Ashgabat,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,
+TN,Tunisia,Africa/Tunis,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
+TO,Tonga,Pacific/Tongatapu,UTC+13:00,13.0,UTC+13:00,UTC+13:00,false,
+TR,Turkey,Europe/Istanbul,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+TT,Trinidad and Tobago,America/Port_of_Spain,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+TV,Tuvalu,Pacific/Funafuti,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,
+TW,Taiwan,Asia/Taipei,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,
+TZ,Tanzania,Africa/Dar_es_Salaam,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+UA,Ukraine,Europe/Kyiv,UTC+02:00,2.0,UTC+02:00,UTC+03:00,true,most of Ukraine
+UA,Ukraine,Europe/Simferopol,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,Crimea
+UG,Uganda,Africa/Kampala,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+UM,United States Minor Outlying Islands,Pacific/Midway,UTC-11:00,-11.0,UTC-11:00,UTC-11:00,false,Midway Islands
+UM,United States Minor Outlying Islands,Pacific/Wake,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,Wake Island
+US,United States,America/Adak,UTC-10:00,-10.0,UTC-10:00,UTC-09:00,true,Alaska - western Aleutians
+US,United States,Pacific/Honolulu,UTC-10:00,-10.0,UTC-10:00,UTC-10:00,false,Hawaii
+US,United States,America/Anchorage,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska (most areas)
+US,United States,America/Juneau,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska - Juneau area
+US,United States,America/Metlakatla,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska - Annette Island
+US,United States,America/Nome,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska (west)
+US,United States,America/Sitka,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska - Sitka area
+US,United States,America/Yakutat,UTC-09:00,-9.0,UTC-09:00,UTC-08:00,true,Alaska - Yakutat
+US,United States,America/Los_Angeles,UTC-08:00,-8.0,UTC-08:00,UTC-07:00,true,Pacific
+US,United States,America/Boise,UTC-07:00,-7.0,UTC-07:00,UTC-06:00,true,"Mountain - ID (south), OR (east)"
+US,United States,America/Denver,UTC-07:00,-7.0,UTC-07:00,UTC-06:00,true,Mountain (most areas)
+US,United States,America/Phoenix,UTC-07:00,-7.0,UTC-07:00,UTC-07:00,false,MST - AZ (except Navajo)
+US,United States,America/Chicago,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central (most areas)
+US,United States,America/Indiana/Knox,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - IN (Starke)
+US,United States,America/Indiana/Tell_City,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - IN (Perry)
+US,United States,America/Menominee,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - MI (Wisconsin border)
+US,United States,America/North_Dakota/Beulah,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - ND (Mercer)
+US,United States,America/North_Dakota/Center,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - ND (Oliver)
+US,United States,America/North_Dakota/New_Salem,UTC-06:00,-6.0,UTC-06:00,UTC-05:00,true,Central - ND (Morton rural)
+US,United States,America/Detroit,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - MI (most areas)
+US,United States,America/Indiana/Indianapolis,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - IN (most areas)
+US,United States,America/Indiana/Marengo,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - IN (Crawford)
+US,United States,America/Indiana/Petersburg,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - IN (Pike)
+US,United States,America/Indiana/Vevay,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - IN (Switzerland)
+US,United States,America/Indiana/Vincennes,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,"Eastern - IN (Da, Du, K, Mn)"
+US,United States,America/Indiana/Winamac,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - IN (Pulaski)
+US,United States,America/Kentucky/Louisville,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - KY (Louisville area)
+US,United States,America/Kentucky/Monticello,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern - KY (Wayne)
+US,United States,America/New_York,UTC-05:00,-5.0,UTC-05:00,UTC-04:00,true,Eastern (most areas)
+UY,Uruguay,America/Montevideo,UTC-03:00,-3.0,UTC-03:00,UTC-03:00,false,
+UZ,Uzbekistan,Asia/Samarkand,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Uzbekistan (west)
+UZ,Uzbekistan,Asia/Tashkent,UTC+05:00,5.0,UTC+05:00,UTC+05:00,false,Uzbekistan (east)
+VA,Vatican,Europe/Vatican,UTC+01:00,1.0,UTC+01:00,UTC+02:00,true,
+VC,Saint Vincent and the Grenadines,America/St_Vincent,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+VE,Venezuela,America/Caracas,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+VG,British Virgin Islands,America/Tortola,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+VI,U.S. Virgin Islands,America/St_Thomas,UTC-04:00,-4.0,UTC-04:00,UTC-04:00,false,
+VN,Vietnam,Asia/Ho_Chi_Minh,UTC+07:00,7.0,UTC+07:00,UTC+07:00,false,
+VU,Vanuatu,Pacific/Efate,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,
+WF,Wallis and Futuna,Pacific/Wallis,UTC+12:00,12.0,UTC+12:00,UTC+12:00,false,
+WS,Samoa,Pacific/Apia,UTC+13:00,13.0,UTC+13:00,UTC+13:00,false,
+YE,Yemen,Asia/Aden,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+YT,Mayotte,Indian/Mayotte,UTC+03:00,3.0,UTC+03:00,UTC+03:00,false,
+ZA,South Africa,Africa/Johannesburg,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+ZM,Zambia,Africa/Lusaka,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
+ZW,Zimbabwe,Africa/Harare,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,

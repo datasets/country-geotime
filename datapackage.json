@@ -1,0 +1,245 @@
+{
+  "name": "country-geotime",
+  "title": "Country Time Zones and Neighbours",
+  "description": "The time zones each country uses, with standard and summer UTC offsets, and which countries share a land border, for 250 countries and territories, from GeoNames and the IANA time zone database. Russia spans 11 time zones, more than any other country; Russia and China each border 14 countries.",
+  "status": "enriched",
+  "version": "2026.12.12",
+  "keywords": [
+    "time zones by country",
+    "UTC offset by country",
+    "countries with most time zones",
+    "IANA time zone database",
+    "country neighbours",
+    "land borders between countries",
+    "countries bordering most countries",
+    "daylight saving time by country",
+    "tz database country",
+    "country geotime"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (GeoNames: \"This work is licensed under a Creative Commons Attribution 4.0 License\"); IANA tz database zone.tab is public domain. Credit GeoNames.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GeoNames countryInfo.txt (neighbours, names, capitals)",
+      "path": "https://download.geonames.org/export/dump/countryInfo.txt"
+    },
+    {
+      "title": "GeoNames timeZones.txt (time zones by country with offsets for January and July 2026)",
+      "path": "https://download.geonames.org/export/dump/timeZones.txt"
+    },
+    {
+      "title": "IANA Time Zone Database, release 2026f (zone.tab comments)",
+      "path": "https://data.iana.org/time-zones/tzdata-latest.tar.gz"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "country-time-zones",
+      "path": "data/country-time-zones.csv",
+      "title": "Time zones used in each country",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory name (GeoNames)."
+          },
+          {
+            "name": "time_zone",
+            "type": "string",
+            "description": "IANA time zone ID (e.g. Europe/Paris)."
+          },
+          {
+            "name": "standard_offset",
+            "type": "string",
+            "description": "Standard (winter) offset from UTC, as UTC+hh:mm."
+          },
+          {
+            "name": "standard_offset_hours",
+            "type": "number",
+            "description": "The same in hours (5.75 for UTC+05:45)."
+          },
+          {
+            "name": "offset_january",
+            "type": "string",
+            "description": "Offset in force on 1 January 2026."
+          },
+          {
+            "name": "offset_july",
+            "type": "string",
+            "description": "Offset in force on 1 July 2026."
+          },
+          {
+            "name": "observes_dst",
+            "type": "boolean",
+            "description": "True if the January and July 2026 offsets differ (daylight saving time in either hemisphere)."
+          },
+          {
+            "name": "iana_comment",
+            "type": "string",
+            "description": "Region the zone covers, from the IANA zone.tab file, where the country has several zones."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "time_zone"
+        ]
+      }
+    },
+    {
+      "name": "country-neighbours",
+      "path": "data/country-neighbours.csv",
+      "title": "Countries that share a land border",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country."
+          },
+          {
+            "name": "neighbour_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of a country it shares a land border with."
+          },
+          {
+            "name": "neighbour",
+            "type": "string",
+            "description": "That country."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "neighbour_code"
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "path": "data/countries.csv",
+      "title": "Countries with their number of neighbours and time zones",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, as GeoNames uses it)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "numeric",
+            "type": "string",
+            "description": "ISO 3166-1 numeric code (kept as text, with leading zeros)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country."
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent (GeoNames)."
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital (GeoNames)."
+          },
+          {
+            "name": "land_neighbours",
+            "type": "integer",
+            "description": "Countries it shares a land border with."
+          },
+          {
+            "name": "time_zone_ids",
+            "type": "integer",
+            "description": "IANA time zone IDs GeoNames lists for it."
+          },
+          {
+            "name": "standard_offsets",
+            "type": "integer",
+            "description": "Distinct standard UTC offsets among them: the number of time zones in the everyday sense."
+          },
+          {
+            "name": "westernmost_offset",
+            "type": "string",
+            "description": "Lowest standard offset."
+          },
+          {
+            "name": "easternmost_offset",
+            "type": "string",
+            "description": "Highest standard offset."
+          }
+        ],
+        "primaryKey": [
+          "country_code"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-time-zones",
+      "title": "Russia spans 11 time zones, more than any other country",
+      "description": "Distinct standard UTC offsets used in each country, for those with four or more (Antarctica counts the time zones of its research stations). Russia runs from UTC+02:00 in Kaliningrad to UTC+12:00 in Kamchatka. France's often-quoted 12 zones are spread over territories that have their own country codes here.",
+      "resourceName": "countries",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 120,
+        "x": {
+          "grid": true,
+          "label": "Time zones (distinct standard UTC offsets)"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "standard_offsets",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "standard_offsets",
+            "filter": [
+              {
+                "field": "standard_offsets",
+                "gte": 4
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

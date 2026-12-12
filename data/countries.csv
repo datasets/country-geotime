@@ -1,0 +1,251 @@
+country_code,iso3,numeric,country,continent,capital,land_neighbours,time_zone_ids,standard_offsets,westernmost_offset,easternmost_offset
+AD,AND,020,Andorra,Europe,Andorra la Vella,2,1,1,UTC+01:00,UTC+01:00
+AE,ARE,784,United Arab Emirates,Asia,Abu Dhabi,2,1,1,UTC+04:00,UTC+04:00
+AF,AFG,004,Afghanistan,Asia,Kabul,6,1,1,UTC+04:30,UTC+04:30
+AG,ATG,028,Antigua and Barbuda,North America,St. John's,0,1,1,UTC-04:00,UTC-04:00
+AI,AIA,660,Anguilla,North America,The Valley,0,1,1,UTC-04:00,UTC-04:00
+AL,ALB,008,Albania,Europe,Tirana,5,1,1,UTC+01:00,UTC+01:00
+AM,ARM,051,Armenia,Asia,Yerevan,4,1,1,UTC+04:00,UTC+04:00
+AO,AGO,024,Angola,Africa,Luanda,4,1,1,UTC+01:00,UTC+01:00
+AQ,ATA,010,Antarctica,Antarctica,,0,10,8,UTC-03:00,UTC+12:00
+AR,ARG,032,Argentina,South America,Buenos Aires,5,12,1,UTC-03:00,UTC-03:00
+AS,ASM,016,American Samoa,Oceania,Pago Pago,0,1,1,UTC-11:00,UTC-11:00
+AT,AUT,040,Austria,Europe,Vienna,8,1,1,UTC+01:00,UTC+01:00
+AU,AUS,036,Australia,Oceania,Canberra,0,12,5,UTC+08:00,UTC+10:30
+AW,ABW,533,Aruba,North America,Oranjestad,0,1,1,UTC-04:00,UTC-04:00
+AX,ALA,248,Aland Islands,Europe,Mariehamn,0,1,1,UTC+02:00,UTC+02:00
+AZ,AZE,031,Azerbaijan,Asia,Baku,5,1,1,UTC+04:00,UTC+04:00
+BA,BIH,070,Bosnia and Herzegovina,Europe,Sarajevo,3,1,1,UTC+01:00,UTC+01:00
+BB,BRB,052,Barbados,North America,Bridgetown,0,1,1,UTC-04:00,UTC-04:00
+BD,BGD,050,Bangladesh,Asia,Dhaka,2,1,1,UTC+06:00,UTC+06:00
+BE,BEL,056,Belgium,Europe,Brussels,4,1,1,UTC+01:00,UTC+01:00
+BF,BFA,854,Burkina Faso,Africa,Ouagadougou,6,1,1,UTC+00:00,UTC+00:00
+BG,BGR,100,Bulgaria,Europe,Sofia,5,1,1,UTC+02:00,UTC+02:00
+BH,BHR,048,Bahrain,Asia,Manama,0,1,1,UTC+03:00,UTC+03:00
+BI,BDI,108,Burundi,Africa,Gitega,3,1,1,UTC+02:00,UTC+02:00
+BJ,BEN,204,Benin,Africa,Porto-Novo,4,1,1,UTC+01:00,UTC+01:00
+BL,BLM,652,Saint Barthelemy,North America,Gustavia,0,1,1,UTC-04:00,UTC-04:00
+BM,BMU,060,Bermuda,North America,Hamilton,0,1,1,UTC-04:00,UTC-04:00
+BN,BRN,096,Brunei,Asia,Bandar Seri Begawan,1,1,1,UTC+08:00,UTC+08:00
+BO,BOL,068,Bolivia,South America,Sucre,5,1,1,UTC-04:00,UTC-04:00
+BQ,BES,535,"Bonaire, Saint Eustatius and Saba ",North America,,0,1,1,UTC-04:00,UTC-04:00
+BR,BRA,076,Brazil,South America,Brasilia,10,16,4,UTC-05:00,UTC-02:00
+BS,BHS,044,Bahamas,North America,Nassau,0,1,1,UTC-05:00,UTC-05:00
+BT,BTN,064,Bhutan,Asia,Thimphu,2,1,1,UTC+06:00,UTC+06:00
+BV,BVT,074,Bouvet Island,Antarctica,,0,0,0,,
+BW,BWA,072,Botswana,Africa,Gaborone,3,1,1,UTC+02:00,UTC+02:00
+BY,BLR,112,Belarus,Europe,Minsk,5,1,1,UTC+03:00,UTC+03:00
+BZ,BLZ,084,Belize,North America,Belmopan,2,1,1,UTC-06:00,UTC-06:00
+CA,CAN,124,Canada,North America,Ottawa,1,23,5,UTC-07:00,UTC-03:30
+CC,CCK,166,Cocos Islands,Asia,West Island,0,1,1,UTC+06:30,UTC+06:30
+CD,COD,180,Democratic Republic of the Congo,Africa,Kinshasa,9,2,2,UTC+01:00,UTC+02:00
+CF,CAF,140,Central African Republic,Africa,Bangui,6,1,1,UTC+01:00,UTC+01:00
+CG,COG,178,Republic of the Congo,Africa,Brazzaville,5,1,1,UTC+01:00,UTC+01:00
+CH,CHE,756,Switzerland,Europe,Bern,5,1,1,UTC+01:00,UTC+01:00
+CI,CIV,384,Ivory Coast,Africa,Yamoussoukro,5,1,1,UTC+00:00,UTC+00:00
+CK,COK,184,Cook Islands,Oceania,Avarua,0,1,1,UTC-10:00,UTC-10:00
+CL,CHL,152,Chile,South America,Santiago,3,4,3,UTC-06:00,UTC-03:00
+CM,CMR,120,Cameroon,Africa,Yaounde,6,1,1,UTC+01:00,UTC+01:00
+CN,CHN,156,China,Asia,Beijing,14,2,2,UTC+06:00,UTC+08:00
+CO,COL,170,Colombia,South America,Bogota,5,1,1,UTC-05:00,UTC-05:00
+CR,CRI,188,Costa Rica,North America,San Jose,2,1,1,UTC-06:00,UTC-06:00
+CU,CUB,192,Cuba,North America,Havana,1,1,1,UTC-05:00,UTC-05:00
+CV,CPV,132,Cabo Verde,Africa,Praia,0,1,1,UTC-01:00,UTC-01:00
+CW,CUW,531,Curacao,North America, Willemstad,0,1,1,UTC-04:00,UTC-04:00
+CX,CXR,162,Christmas Island,Oceania,Flying Fish Cove,0,1,1,UTC+07:00,UTC+07:00
+CY,CYP,196,Cyprus,Europe,Nicosia,0,2,1,UTC+02:00,UTC+02:00
+CZ,CZE,203,Czechia,Europe,Prague,4,1,1,UTC+01:00,UTC+01:00
+DE,DEU,276,Germany,Europe,Berlin,9,2,1,UTC+01:00,UTC+01:00
+DJ,DJI,262,Djibouti,Africa,Djibouti,3,1,1,UTC+03:00,UTC+03:00
+DK,DNK,208,Denmark,Europe,Copenhagen,1,1,1,UTC+01:00,UTC+01:00
+DM,DMA,212,Dominica,North America,Roseau,0,1,1,UTC-04:00,UTC-04:00
+DO,DOM,214,Dominican Republic,North America,Santo Domingo,1,1,1,UTC-04:00,UTC-04:00
+DZ,DZA,012,Algeria,Africa,Algiers,7,1,1,UTC+01:00,UTC+01:00
+EC,ECU,218,Ecuador,South America,Quito,2,2,2,UTC-06:00,UTC-05:00
+EE,EST,233,Estonia,Europe,Tallinn,2,1,1,UTC+02:00,UTC+02:00
+EG,EGY,818,Egypt,Africa,Cairo,4,1,1,UTC+02:00,UTC+02:00
+EH,ESH,732,Western Sahara,Africa,El-Aaiun,3,1,1,UTC+00:00,UTC+00:00
+ER,ERI,232,Eritrea,Africa,Asmara,3,1,1,UTC+03:00,UTC+03:00
+ES,ESP,724,Spain,Europe,Madrid,5,3,2,UTC+00:00,UTC+01:00
+ET,ETH,231,Ethiopia,Africa,Addis Ababa,6,1,1,UTC+03:00,UTC+03:00
+FI,FIN,246,Finland,Europe,Helsinki,3,1,1,UTC+02:00,UTC+02:00
+FJ,FJI,242,Fiji,Oceania,Suva,0,1,1,UTC+12:00,UTC+12:00
+FK,FLK,238,Falkland Islands,South America,Stanley,0,1,1,UTC-03:00,UTC-03:00
+FM,FSM,583,Micronesia,Oceania,Palikir,0,3,2,UTC+10:00,UTC+11:00
+FO,FRO,234,Faroe Islands,Europe,Torshavn,0,1,1,UTC+00:00,UTC+00:00
+FR,FRA,250,France,Europe,Paris,8,1,1,UTC+01:00,UTC+01:00
+GA,GAB,266,Gabon,Africa,Libreville,3,1,1,UTC+01:00,UTC+01:00
+GB,GBR,826,United Kingdom,Europe,London,1,1,1,UTC+00:00,UTC+00:00
+GD,GRD,308,Grenada,North America,St. George's,0,1,1,UTC-04:00,UTC-04:00
+GE,GEO,268,Georgia,Asia,Tbilisi,4,1,1,UTC+04:00,UTC+04:00
+GF,GUF,254,French Guiana,South America,Cayenne,2,1,1,UTC-03:00,UTC-03:00
+GG,GGY,831,Guernsey,Europe,St Peter Port,0,1,1,UTC+00:00,UTC+00:00
+GH,GHA,288,Ghana,Africa,Accra,3,1,1,UTC+00:00,UTC+00:00
+GI,GIB,292,Gibraltar,Europe,Gibraltar,1,1,1,UTC+01:00,UTC+01:00
+GL,GRL,304,Greenland,North America,Nuuk,0,4,3,UTC-04:00,UTC+00:00
+GM,GMB,270,Gambia,Africa,Banjul,1,1,1,UTC+00:00,UTC+00:00
+GN,GIN,324,Guinea,Africa,Conakry,6,1,1,UTC+00:00,UTC+00:00
+GP,GLP,312,Guadeloupe,North America,Basse-Terre,0,1,1,UTC-04:00,UTC-04:00
+GQ,GNQ,226,Equatorial Guinea,Africa,Ciudad de la Paz,2,1,1,UTC+01:00,UTC+01:00
+GR,GRC,300,Greece,Europe,Athens,4,1,1,UTC+02:00,UTC+02:00
+GS,SGS,239,South Georgia and the South Sandwich Islands,Antarctica,Grytviken,0,1,1,UTC-02:00,UTC-02:00
+GT,GTM,320,Guatemala,North America,Guatemala City,4,1,1,UTC-06:00,UTC-06:00
+GU,GUM,316,Guam,Oceania,Hagatna,0,1,1,UTC+10:00,UTC+10:00
+GW,GNB,624,Guinea-Bissau,Africa,Bissau,2,1,1,UTC+00:00,UTC+00:00
+GY,GUY,328,Guyana,South America,Georgetown,3,1,1,UTC-04:00,UTC-04:00
+HK,HKG,344,Hong Kong,Asia,Hong Kong,0,1,1,UTC+08:00,UTC+08:00
+HM,HMD,334,Heard Island and McDonald Islands,Antarctica,,0,0,0,,
+HN,HND,340,Honduras,North America,Tegucigalpa,3,1,1,UTC-06:00,UTC-06:00
+HR,HRV,191,Croatia,Europe,Zagreb,5,1,1,UTC+01:00,UTC+01:00
+HT,HTI,332,Haiti,North America,Port-au-Prince,1,1,1,UTC-05:00,UTC-05:00
+HU,HUN,348,Hungary,Europe,Budapest,7,1,1,UTC+01:00,UTC+01:00
+ID,IDN,360,Indonesia,Asia,Jakarta,3,4,3,UTC+07:00,UTC+09:00
+IE,IRL,372,Ireland,Europe,Dublin,1,1,1,UTC+00:00,UTC+00:00
+IL,ISR,376,Israel,Asia,Jerusalem,5,1,1,UTC+02:00,UTC+02:00
+IM,IMN,833,Isle of Man,Europe,Douglas,0,1,1,UTC+00:00,UTC+00:00
+IN,IND,356,India,Asia,New Delhi,6,1,1,UTC+05:30,UTC+05:30
+IO,IOT,086,British Indian Ocean Territory,Asia,Diego Garcia,0,1,1,UTC+06:00,UTC+06:00
+IQ,IRQ,368,Iraq,Asia,Baghdad,6,1,1,UTC+03:00,UTC+03:00
+IR,IRN,364,Iran,Asia,Tehran,7,1,1,UTC+03:30,UTC+03:30
+IS,ISL,352,Iceland,Europe,Reykjavik,0,1,1,UTC+00:00,UTC+00:00
+IT,ITA,380,Italy,Europe,Rome,6,1,1,UTC+01:00,UTC+01:00
+JE,JEY,832,Jersey,Europe,Saint Helier,0,1,1,UTC+00:00,UTC+00:00
+JM,JAM,388,Jamaica,North America,Kingston,0,1,1,UTC-05:00,UTC-05:00
+JO,JOR,400,Jordan,Asia,Amman,5,1,1,UTC+03:00,UTC+03:00
+JP,JPN,392,Japan,Asia,Tokyo,0,1,1,UTC+09:00,UTC+09:00
+KE,KEN,404,Kenya,Africa,Nairobi,5,1,1,UTC+03:00,UTC+03:00
+KG,KGZ,417,Kyrgyzstan,Asia,Bishkek,4,1,1,UTC+06:00,UTC+06:00
+KH,KHM,116,Cambodia,Asia,Phnom Penh,3,1,1,UTC+07:00,UTC+07:00
+KI,KIR,296,Kiribati,Oceania,Tarawa,0,3,3,UTC+12:00,UTC+14:00
+KM,COM,174,Comoros,Africa,Moroni,0,1,1,UTC+03:00,UTC+03:00
+KN,KNA,659,Saint Kitts and Nevis,North America,Basseterre,0,1,1,UTC-04:00,UTC-04:00
+KP,PRK,408,North Korea,Asia,Pyongyang,3,1,1,UTC+09:00,UTC+09:00
+KR,KOR,410,South Korea,Asia,Seoul,1,1,1,UTC+09:00,UTC+09:00
+KW,KWT,414,Kuwait,Asia,Kuwait City,2,1,1,UTC+03:00,UTC+03:00
+KY,CYM,136,Cayman Islands,North America,George Town,0,1,1,UTC-05:00,UTC-05:00
+KZ,KAZ,398,Kazakhstan,Asia,Nur-Sultan,5,7,1,UTC+05:00,UTC+05:00
+LA,LAO,418,Laos,Asia,Vientiane,5,1,1,UTC+07:00,UTC+07:00
+LB,LBN,422,Lebanon,Asia,Beirut,2,1,1,UTC+02:00,UTC+02:00
+LC,LCA,662,Saint Lucia,North America,Castries,0,1,1,UTC-04:00,UTC-04:00
+LI,LIE,438,Liechtenstein,Europe,Vaduz,2,1,1,UTC+01:00,UTC+01:00
+LK,LKA,144,Sri Lanka,Asia,Colombo,0,1,1,UTC+05:30,UTC+05:30
+LR,LBR,430,Liberia,Africa,Monrovia,3,1,1,UTC+00:00,UTC+00:00
+LS,LSO,426,Lesotho,Africa,Maseru,1,1,1,UTC+02:00,UTC+02:00
+LT,LTU,440,Lithuania,Europe,Vilnius,4,1,1,UTC+02:00,UTC+02:00
+LU,LUX,442,Luxembourg,Europe,Luxembourg,3,1,1,UTC+01:00,UTC+01:00
+LV,LVA,428,Latvia,Europe,Riga,4,1,1,UTC+02:00,UTC+02:00
+LY,LBY,434,Libya,Africa,Tripoli,6,1,1,UTC+02:00,UTC+02:00
+MA,MAR,504,Morocco,Africa,Rabat,3,1,1,UTC+00:00,UTC+00:00
+MC,MCO,492,Monaco,Europe,Monaco,1,1,1,UTC+01:00,UTC+01:00
+MD,MDA,498,Moldova,Europe,Chisinau,2,1,1,UTC+02:00,UTC+02:00
+ME,MNE,499,Montenegro,Europe,Podgorica,5,1,1,UTC+01:00,UTC+01:00
+MF,MAF,663,Saint Martin,North America,Marigot,1,1,1,UTC-04:00,UTC-04:00
+MG,MDG,450,Madagascar,Africa,Antananarivo,0,1,1,UTC+03:00,UTC+03:00
+MH,MHL,584,Marshall Islands,Oceania,Majuro,0,2,1,UTC+12:00,UTC+12:00
+MK,MKD,807,North Macedonia,Europe,Skopje,5,1,1,UTC+01:00,UTC+01:00
+ML,MLI,466,Mali,Africa,Bamako,7,1,1,UTC+00:00,UTC+00:00
+MM,MMR,104,Myanmar,Asia,Nay Pyi Taw,5,1,1,UTC+06:30,UTC+06:30
+MN,MNG,496,Mongolia,Asia,Ulaanbaatar,2,2,2,UTC+07:00,UTC+08:00
+MO,MAC,446,Macao,Asia,Macao,0,1,1,UTC+08:00,UTC+08:00
+MP,MNP,580,Northern Mariana Islands,Oceania,Saipan,0,1,1,UTC+10:00,UTC+10:00
+MQ,MTQ,474,Martinique,North America,Fort-de-France,0,1,1,UTC-04:00,UTC-04:00
+MR,MRT,478,Mauritania,Africa,Nouakchott,4,1,1,UTC+00:00,UTC+00:00
+MS,MSR,500,Montserrat,North America,Plymouth,0,1,1,UTC-04:00,UTC-04:00
+MT,MLT,470,Malta,Europe,Valletta,0,1,1,UTC+01:00,UTC+01:00
+MU,MUS,480,Mauritius,Africa,Port Louis,0,1,1,UTC+04:00,UTC+04:00
+MV,MDV,462,Maldives,Asia,Male,0,1,1,UTC+05:00,UTC+05:00
+MW,MWI,454,Malawi,Africa,Lilongwe,3,1,1,UTC+02:00,UTC+02:00
+MX,MEX,484,Mexico,North America,Mexico City,3,12,4,UTC-08:00,UTC-05:00
+MY,MYS,458,Malaysia,Asia,Kuala Lumpur,3,2,1,UTC+08:00,UTC+08:00
+MZ,MOZ,508,Mozambique,Africa,Maputo,6,1,1,UTC+02:00,UTC+02:00
+NA,NAM,516,Namibia,Africa,Windhoek,4,1,1,UTC+01:00,UTC+01:00
+NC,NCL,540,New Caledonia,Oceania,Noumea,0,1,1,UTC+11:00,UTC+11:00
+NE,NER,562,Niger,Africa,Niamey,7,1,1,UTC+01:00,UTC+01:00
+NF,NFK,574,Norfolk Island,Oceania,Kingston,0,1,1,UTC+11:00,UTC+11:00
+NG,NGA,566,Nigeria,Africa,Abuja,4,1,1,UTC+01:00,UTC+01:00
+NI,NIC,558,Nicaragua,North America,Managua,2,1,1,UTC-06:00,UTC-06:00
+NL,NLD,528,The Netherlands,Europe,Amsterdam,2,1,1,UTC+01:00,UTC+01:00
+NO,NOR,578,Norway,Europe,Oslo,3,1,1,UTC+01:00,UTC+01:00
+NP,NPL,524,Nepal,Asia,Kathmandu,2,1,1,UTC+05:45,UTC+05:45
+NR,NRU,520,Nauru,Oceania,Yaren,0,1,1,UTC+12:00,UTC+12:00
+NU,NIU,570,Niue,Oceania,Alofi,0,1,1,UTC-11:00,UTC-11:00
+NZ,NZL,554,New Zealand,Oceania,Wellington,0,2,2,UTC+12:00,UTC+12:45
+OM,OMN,512,Oman,Asia,Muscat,3,1,1,UTC+04:00,UTC+04:00
+PA,PAN,591,Panama,North America,Panama City,2,1,1,UTC-05:00,UTC-05:00
+PE,PER,604,Peru,South America,Lima,5,1,1,UTC-05:00,UTC-05:00
+PF,PYF,258,French Polynesia,Oceania,Papeete,0,3,3,UTC-10:00,UTC-09:00
+PG,PNG,598,Papua New Guinea,Oceania,Port Moresby,1,2,2,UTC+10:00,UTC+11:00
+PH,PHL,608,Philippines,Asia,Manila,0,1,1,UTC+08:00,UTC+08:00
+PK,PAK,586,Pakistan,Asia,Islamabad,4,1,1,UTC+05:00,UTC+05:00
+PL,POL,616,Poland,Europe,Warsaw,7,1,1,UTC+01:00,UTC+01:00
+PM,SPM,666,Saint Pierre and Miquelon,North America,Saint-Pierre,0,1,1,UTC-03:00,UTC-03:00
+PN,PCN,612,Pitcairn,Oceania,Adamstown,0,1,1,UTC-08:00,UTC-08:00
+PR,PRI,630,Puerto Rico,North America,San Juan,0,1,1,UTC-04:00,UTC-04:00
+PS,PSE,275,Palestinian Territory,Asia,East Jerusalem,3,2,1,UTC+02:00,UTC+02:00
+PT,PRT,620,Portugal,Europe,Lisbon,1,3,2,UTC-01:00,UTC+00:00
+PW,PLW,585,Palau,Oceania,Melekeok,0,1,1,UTC+09:00,UTC+09:00
+PY,PRY,600,Paraguay,South America,Asuncion,3,1,1,UTC-03:00,UTC-03:00
+QA,QAT,634,Qatar,Asia,Doha,1,1,1,UTC+03:00,UTC+03:00
+RE,REU,638,Reunion,Africa,Saint-Denis,0,1,1,UTC+04:00,UTC+04:00
+RO,ROU,642,Romania,Europe,Bucharest,5,1,1,UTC+02:00,UTC+02:00
+RS,SRB,688,Serbia,Europe,Belgrade,9,1,1,UTC+01:00,UTC+01:00
+RU,RUS,643,Russia,Europe,Moscow,14,26,11,UTC+02:00,UTC+12:00
+RW,RWA,646,Rwanda,Africa,Kigali,4,1,1,UTC+02:00,UTC+02:00
+SA,SAU,682,Saudi Arabia,Asia,Riyadh,7,1,1,UTC+03:00,UTC+03:00
+SB,SLB,090,Solomon Islands,Oceania,Honiara,0,1,1,UTC+11:00,UTC+11:00
+SC,SYC,690,Seychelles,Africa,Victoria,0,1,1,UTC+04:00,UTC+04:00
+SD,SDN,729,Sudan,Africa,Khartoum,7,1,1,UTC+02:00,UTC+02:00
+SE,SWE,752,Sweden,Europe,Stockholm,2,1,1,UTC+01:00,UTC+01:00
+SG,SGP,702,Singapore,Asia,Singapore,0,1,1,UTC+08:00,UTC+08:00
+SH,SHN,654,Saint Helena,Africa,Jamestown,0,1,1,UTC+00:00,UTC+00:00
+SI,SVN,705,Slovenia,Europe,Ljubljana,4,1,1,UTC+01:00,UTC+01:00
+SJ,SJM,744,Svalbard and Jan Mayen,Europe,Longyearbyen,0,1,1,UTC+01:00,UTC+01:00
+SK,SVK,703,Slovakia,Europe,Bratislava,5,1,1,UTC+01:00,UTC+01:00
+SL,SLE,694,Sierra Leone,Africa,Freetown,2,1,1,UTC+00:00,UTC+00:00
+SM,SMR,674,San Marino,Europe,San Marino,1,1,1,UTC+01:00,UTC+01:00
+SN,SEN,686,Senegal,Africa,Dakar,5,1,1,UTC+00:00,UTC+00:00
+SO,SOM,706,Somalia,Africa,Mogadishu,3,1,1,UTC+03:00,UTC+03:00
+SR,SUR,740,Suriname,South America,Paramaribo,3,1,1,UTC-03:00,UTC-03:00
+SS,SSD,728,South Sudan,Africa,Juba,6,1,1,UTC+02:00,UTC+02:00
+ST,STP,678,Sao Tome and Principe,Africa,Sao Tome,0,1,1,UTC+00:00,UTC+00:00
+SV,SLV,222,El Salvador,North America,San Salvador,2,1,1,UTC-06:00,UTC-06:00
+SX,SXM,534,Sint Maarten,North America,Philipsburg,1,1,1,UTC-04:00,UTC-04:00
+SY,SYR,760,Syria,Asia,Damascus,5,1,1,UTC+03:00,UTC+03:00
+SZ,SWZ,748,Eswatini,Africa,Mbabane,2,1,1,UTC+02:00,UTC+02:00
+TC,TCA,796,Turks and Caicos Islands,North America,Cockburn Town,0,1,1,UTC-05:00,UTC-05:00
+TD,TCD,148,Chad,Africa,N'Djamena,6,1,1,UTC+01:00,UTC+01:00
+TF,ATF,260,French Southern Territories,Antarctica,Port-aux-Francais,0,1,1,UTC+05:00,UTC+05:00
+TG,TGO,768,Togo,Africa,Lome,3,1,1,UTC+00:00,UTC+00:00
+TH,THA,764,Thailand,Asia,Bangkok,4,1,1,UTC+07:00,UTC+07:00
+TJ,TJK,762,Tajikistan,Asia,Dushanbe,4,1,1,UTC+05:00,UTC+05:00
+TK,TKL,772,Tokelau,Oceania,,0,1,1,UTC+13:00,UTC+13:00
+TL,TLS,626,Timor Leste,Oceania,Dili,1,1,1,UTC+09:00,UTC+09:00
+TM,TKM,795,Turkmenistan,Asia,Ashgabat,4,1,1,UTC+05:00,UTC+05:00
+TN,TUN,788,Tunisia,Africa,Tunis,2,1,1,UTC+01:00,UTC+01:00
+TO,TON,776,Tonga,Oceania,Nuku'alofa,0,1,1,UTC+13:00,UTC+13:00
+TR,TUR,792,Turkey,Asia,Ankara,8,1,1,UTC+03:00,UTC+03:00
+TT,TTO,780,Trinidad and Tobago,North America,Port of Spain,0,1,1,UTC-04:00,UTC-04:00
+TV,TUV,798,Tuvalu,Oceania,Funafuti,0,1,1,UTC+12:00,UTC+12:00
+TW,TWN,158,Taiwan,Asia,Taipei,0,1,1,UTC+08:00,UTC+08:00
+TZ,TZA,834,Tanzania,Africa,Dodoma,8,1,1,UTC+03:00,UTC+03:00
+UA,UKR,804,Ukraine,Europe,Kyiv,7,2,2,UTC+02:00,UTC+03:00
+UG,UGA,800,Uganda,Africa,Kampala,5,1,1,UTC+03:00,UTC+03:00
+UM,UMI,581,United States Minor Outlying Islands,Oceania,,0,2,2,UTC-11:00,UTC+12:00
+US,USA,840,United States,North America,Washington,3,29,6,UTC-10:00,UTC-05:00
+UY,URY,858,Uruguay,South America,Montevideo,2,1,1,UTC-03:00,UTC-03:00
+UZ,UZB,860,Uzbekistan,Asia,Tashkent,5,2,1,UTC+05:00,UTC+05:00
+VA,VAT,336,Vatican,Europe,Vatican City,1,1,1,UTC+01:00,UTC+01:00
+VC,VCT,670,Saint Vincent and the Grenadines,North America,Kingstown,0,1,1,UTC-04:00,UTC-04:00
+VE,VEN,862,Venezuela,South America,Caracas,3,1,1,UTC-04:00,UTC-04:00
+VG,VGB,092,British Virgin Islands,North America,Road Town,0,1,1,UTC-04:00,UTC-04:00
+VI,VIR,850,U.S. Virgin Islands,North America,Charlotte Amalie,0,1,1,UTC-04:00,UTC-04:00
+VN,VNM,704,Vietnam,Asia,Hanoi,3,1,1,UTC+07:00,UTC+07:00
+VU,VUT,548,Vanuatu,Oceania,Port Vila,0,1,1,UTC+11:00,UTC+11:00
+WF,WLF,876,Wallis and Futuna,Oceania,Mata Utu,0,1,1,UTC+12:00,UTC+12:00
+WS,WSM,882,Samoa,Oceania,Apia,0,1,1,UTC+13:00,UTC+13:00
+XK,XKX,0,Kosovo,Europe,Pristina,4,0,0,,
+YE,YEM,887,Yemen,Asia,Sanaa,2,1,1,UTC+03:00,UTC+03:00
+YT,MYT,175,Mayotte,Africa,Mamoudzou,0,1,1,UTC+03:00,UTC+03:00
+ZA,ZAF,710,South Africa,Africa,Pretoria,6,1,1,UTC+02:00,UTC+02:00
+ZM,ZMB,894,Zambia,Africa,Lusaka,7,1,1,UTC+02:00,UTC+02:00
+ZW,ZWE,716,Zimbabwe,Africa,Harare,4,1,1,UTC+02:00,UTC+02:00

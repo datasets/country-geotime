@@ -4,6 +4,9 @@ python3 scripts/build.py
 import collections, csv
 
 OBSOLETE = {'CS', 'AN'}  # Serbia and Montenegro, Netherlands Antilles: no longer ISO 3166-1 codes
+# GeoNames' raw offset for Namibia is still UTC+01:00; the country has been on UTC+02:00 all year since 2017 (IANA, and
+# GeoNames' own January and July offsets).
+RAW_FIX = {'Africa/Windhoek': 2.0}
 
 ci = [l.rstrip('\n').split('\t') for l in open('archive/countryInfo.txt', encoding='utf-8') if not l.startswith('#')]
 countries = {r[0]: {'iso3': r[1], 'numeric': r[2], 'name': r[4], 'capital': r[5], 'area_km2': r[6], 'continent': r[8],
@@ -30,6 +33,7 @@ for l in list(open('archive/timeZones.txt', encoding='utf-8'))[1:]:
     if c in OBSOLETE:
         continue
     jan, jul, raw = float(jan), float(jul), float(raw)
+    raw = RAW_FIX.get(z, raw)
     zones[c].append(raw)
     rows.append({'country_code': c, 'country': countries[c]['name'], 'time_zone': z,
                  'standard_offset': fmt(raw), 'standard_offset_hours': raw,

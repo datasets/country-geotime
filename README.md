@@ -25,7 +25,7 @@ Which countries span the most time zones, and which have the most neighbours? Th
 
 Licence: [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). GeoNames: "This work is licensed under a Creative Commons Attribution 4.0 License". The IANA tz database files are in the public domain. Credit: GeoNames (geonames.org); IANA Time Zone Database.
 
-Changes made here: files joined and reshaped; offsets written as UTC+hh:mm; obsolete codes (CS, Serbia and Montenegro; AN, Netherlands Antilles) left out; counts computed.
+Changes made here: files joined and reshaped; offsets written as UTC+hh:mm; obsolete codes (CS, Serbia and Montenegro; AN, Netherlands Antilles) left out; Namibia's standard offset corrected from GeoNames' UTC+01:00 to UTC+02:00, which it has used all year since 2017; counts computed.
 
 ## Upkeep
 

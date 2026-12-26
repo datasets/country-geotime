@@ -264,7 +264,7 @@ MX,Mexico,America/Cancun,UTC-05:00,-5.0,UTC-05:00,UTC-05:00,false,Quintana Roo
 MY,Malaysia,Asia/Kuala_Lumpur,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,Malaysia (peninsula)
 MY,Malaysia,Asia/Kuching,UTC+08:00,8.0,UTC+08:00,UTC+08:00,false,"Sabah, Sarawak"
 MZ,Mozambique,Africa/Maputo,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
-NA,Namibia,Africa/Windhoek,UTC+01:00,1.0,UTC+02:00,UTC+02:00,false,
+NA,Namibia,Africa/Windhoek,UTC+02:00,2.0,UTC+02:00,UTC+02:00,false,
 NC,New Caledonia,Pacific/Noumea,UTC+11:00,11.0,UTC+11:00,UTC+11:00,false,
 NE,Niger,Africa/Niamey,UTC+01:00,1.0,UTC+01:00,UTC+01:00,false,
 NF,Norfolk Island,Pacific/Norfolk,UTC+11:00,11.0,UTC+12:00,UTC+11:00,true,

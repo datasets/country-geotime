@@ -1,4 +1,4 @@
-Which countries span the most time zones, and which have the most neighbours? This dataset lists the time zones each of 250 countries and territories uses, with standard and summer offsets from UTC, and the countries GeoNames lists as sharing a land border. It joins GeoNames' country and time-zone files with the IANA time zone database, the one computers use to tell the time, and complements [country codes](https://datahub.io/core/country-codes).
+Clocks in Samoa and American Samoa show the same time, but a day apart. This dataset lists the time zones each of 250 countries and territories uses, with standard and summer offsets from UTC, and the countries GeoNames lists as sharing a land border. It joins GeoNames' country and time-zone files with the IANA time zone database, the one computers use to tell the time, and complements [country codes](https://datahub.io/core/country-codes).
 
 ## What stands out
 

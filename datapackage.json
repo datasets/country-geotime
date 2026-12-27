@@ -1,7 +1,7 @@
 {
   "name": "country-geotime",
   "title": "Country Time Zones and Neighbours",
-  "description": "The time zones each country uses, with standard and summer UTC offsets, and which countries GeoNames lists as sharing a land border, for 250 countries and territories, from GeoNames and the IANA time zone database. Russia spans 11 time zones, more than any other country; Russia and China each border 14 countries.",
+  "description": "Clocks in Samoa and American Samoa show the same time, but a day apart. The time zones each country uses, with standard and summer UTC offsets, and which countries GeoNames lists as sharing a land border, for 250 countries and territories, from GeoNames and the IANA time zone database. Russia spans 11 time zones, more than any other country; Russia and China each border 14 countries.",
   "status": "enriched",
   "version": "2026.12.12",
   "keywords": [
